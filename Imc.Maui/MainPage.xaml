@@ -1,0 +1,84 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Imc.Maui.MainPage"
+             Title="Indice de Masa Corporal"
+             Shell.BackgroundColor="#512BD4"
+             Shell.TitleColor="White">
+
+    <Grid
+        Margin="24"
+        RowSpacing="16">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+
+        <Border
+            Grid.Row="0"
+            Stroke="Gray" Padding="16">
+            <Grid
+                RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="4">
+                <Label
+                    Grid.Row="0"
+                    Text="Peso en kilogramos"/>
+                <Entry
+                    Grid.Row="1"
+                    Keyboard="Numeric"/>
+                <Label
+                    Grid.Row="2"
+                    Text="Estatura en metros"/>
+                <Entry
+                    Grid.Row="3"
+                    Keyboard="Numeric"/>
+            </Grid>
+        </Border>
+
+        <HorizontalStackLayout
+            Spacing="36"
+            HorizontalOptions="Center"
+            VerticalOptions="Center"
+            Grid.Row="1">
+            <Button
+                Text="Calcular"
+                FontSize="Small"/>
+            <Button
+                Text="Limpiar"
+                FontSize="Small"/>
+        </HorizontalStackLayout>
+
+        <Border
+            Grid.Row="2"
+            Stroke="Gray"
+            Padding="16">
+            <Border.StrokeShape>
+                <RoundRectangle CornerRadius="10"/>
+            </Border.StrokeShape>
+
+            <Grid
+                RowDefinitions="Auto,Auto,Auto,Auto"
+                RowSpacing="4">
+                <Label
+                    Grid.Row="0"
+                    Text="El índice de masa corporal es:"
+                    FontSize="Small"/>
+                <Label
+                    Grid.Row="1"
+                    Text="24.1234" 
+                    FontSize="Medium"/>
+                <Label
+                    Grid.Row="2"
+                    Text="La situación nutricional es:"
+                    FontSize="Small"/>
+                <Label
+                    Grid.Row="3"
+                    Text="Peso Normal"
+                    FontSize="Medium"
+                    FontAttributes="Bold"
+                    HorizontalOptions="Center"/>
+            </Grid>
+        </Border>
+    </Grid>
+</ContentPage>
